@@ -1,1 +1,1 @@
-https://kamilllajeon22-ops.github.io/posmotri-v-okno-ad/
+https://github.com/kamilllajeon22-ops/posmotri-v-okno-ad
